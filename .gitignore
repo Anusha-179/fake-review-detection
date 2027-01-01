@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# data, trained models and user database stay on your laptop
+amazon_reviews.txt
+saved_models/
+results/
+instance/
+*.db
